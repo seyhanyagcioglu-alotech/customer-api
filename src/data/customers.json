@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "name": "Ahmet Yılmaz",
+    "email": "ahmet.yilmaz@email.com",
+    "phone": "+90 532 123 45 67",
+    "address": "İstanbul, Türkiye",
+    "registrationDate": "2023-01-15"
+  },
+  {
+    "id": 2,
+    "name": "Fatma Demir",
+    "email": "fatma.demir@email.com",
+    "phone": "+90 533 234 56 78",
+    "address": "Ankara, Türkiye",
+    "registrationDate": "2023-02-20"
+  },
+  {
+    "id": 3,
+    "name": "Mehmet Kaya",
+    "email": "mehmet.kaya@email.com",
+    "phone": "+90 534 345 67 89",
+    "address": "İzmir, Türkiye",
+    "registrationDate": "2023-03-10"
+  },
+  {
+    "id": 4,
+    "name": "Ayşe Çelik",
+    "email": "ayse.celik@email.com",
+    "phone": "+90 535 456 78 90",
+    "address": "Antalya, Türkiye",
+    "registrationDate": "2023-04-05"
+  },
+  {
+    "id": 5,
+    "name": "Ali Özkan",
+    "email": "ali.ozkan@email.com",
+    "phone": "+90 536 567 89 01",
+    "address": "Bursa, Türkiye",
+    "registrationDate": "2023-05-12"
+  },
+  {
+    "id": 6,
+    "name": "Zeynep Arslan",
+    "email": "zeynep.arslan@email.com",
+    "phone": "+90 537 678 90 12",
+    "address": "Gaziantep, Türkiye",
+    "registrationDate": "2023-06-18"
+  },
+  {
+    "id": 7,
+    "name": "Mustafa Polat",
+    "email": "mustafa.polat@email.com",
+    "phone": "+90 538 789 01 23",
+    "address": "Konya, Türkiye",
+    "registrationDate": "2023-07-25"
+  },
+  {
+    "id": 8,
+    "name": "Elif Şahin",
+    "email": "elif.sahin@email.com",
+    "phone": "+90 539 890 12 34",
+    "address": "Kayseri, Türkiye",
+    "registrationDate": "2023-08-30"
+  }
+]
