@@ -142,5 +142,37 @@
     "phone": "+995 599 345 678",
     "address": "Kutaisi, Gürcistan",
     "registrationDate": "2024-03-10"
+  },
+  {
+    "id": 19,
+    "name": "Marco Rossi",
+    "email": "marco.rossi@email.com",
+    "phone": "+39 06 1234 5678",
+    "address": "Roma, İtalya",
+    "registrationDate": "2024-03-18"
+  },
+  {
+    "id": 20,
+    "name": "Giulia Bianchi",
+    "email": "giulia.bianchi@email.com",
+    "phone": "+39 02 2345 6789",
+    "address": "Milano, İtalya",
+    "registrationDate": "2024-03-25"
+  },
+  {
+    "id": 21,
+    "name": "Francesco Colombo",
+    "email": "francesco.colombo@email.com",
+    "phone": "+39 081 3456 7890",
+    "address": "Napoli, İtalya",
+    "registrationDate": "2024-04-05"
+  },
+  {
+    "id": 22,
+    "name": "Sofia Romano",
+    "email": "sofia.romano@email.com",
+    "phone": "+39 055 4567 8901",
+    "address": "Firenze, İtalya",
+    "registrationDate": "2024-04-12"
   }
 ]
