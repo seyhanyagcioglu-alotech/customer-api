@@ -270,5 +270,29 @@
     "phone": "+47 51 45 67 89",
     "address": "Stavanger, Norveç",
     "registrationDate": "2024-10-01"
+  },
+  {
+    "id": 35,
+    "name": "Selin Yıldırım",
+    "email": "selin.yildirim@email.com",
+    "phone": "+90 541 234 56 78",
+    "address": "Adana, Türkiye",
+    "registrationDate": "2024-10-08"
+  },
+  {
+    "id": 36,
+    "name": "Büşra Aydın",
+    "email": "busra.aydin@email.com",
+    "phone": "+90 542 345 67 89",
+    "address": "Eskişehir, Türkiye",
+    "registrationDate": "2024-10-11"
+  },
+  {
+    "id": 37,
+    "name": "Merve Karaca",
+    "email": "merve.karaca@email.com",
+    "phone": "+90 543 456 78 90",
+    "address": "Trabzon, Türkiye",
+    "registrationDate": "2024-10-14"
   }
 ]
