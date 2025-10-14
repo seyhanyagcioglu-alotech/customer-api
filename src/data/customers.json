@@ -238,5 +238,37 @@
     "phone": "+30 265 890 1234",
     "address": "İoannina, Yunanistan",
     "registrationDate": "2024-08-20"
+  },
+  {
+    "id": 31,
+    "name": "Lars Andersen",
+    "email": "lars.andersen@email.com",
+    "phone": "+47 22 12 34 56",
+    "address": "Oslo, Norveç",
+    "registrationDate": "2024-09-05"
+  },
+  {
+    "id": 32,
+    "name": "Ingrid Johansen",
+    "email": "ingrid.johansen@email.com",
+    "phone": "+47 55 23 45 67",
+    "address": "Bergen, Norveç",
+    "registrationDate": "2024-09-15"
+  },
+  {
+    "id": 33,
+    "name": "Erik Olsen",
+    "email": "erik.olsen@email.com",
+    "phone": "+47 73 34 56 78",
+    "address": "Trondheim, Norveç",
+    "registrationDate": "2024-09-25"
+  },
+  {
+    "id": 34,
+    "name": "Karin Hansen",
+    "email": "karin.hansen@email.com",
+    "phone": "+47 51 45 67 89",
+    "address": "Stavanger, Norveç",
+    "registrationDate": "2024-10-01"
   }
 ]
