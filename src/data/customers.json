@@ -78,5 +78,21 @@
     "phone": "+966 55 234 5678",
     "address": "Riyad, Suudi Arabistan",
     "registrationDate": "2023-10-01"
+  },
+  {
+    "id": 11,
+    "name": "Carlos García",
+    "email": "carlos.garcia@email.com",
+    "phone": "+34 612 345 678",
+    "address": "Madrid, İspanya",
+    "registrationDate": "2023-11-05"
+  },
+  {
+    "id": 12,
+    "name": "María López",
+    "email": "maria.lopez@email.com",
+    "phone": "+34 623 456 789",
+    "address": "Barcelona, İspanya",
+    "registrationDate": "2023-11-12"
   }
 ]
