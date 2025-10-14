@@ -174,5 +174,69 @@
     "phone": "+39 055 4567 8901",
     "address": "Firenze, İtalya",
     "registrationDate": "2024-04-12"
+  },
+  {
+    "id": 23,
+    "name": "Γιώργος Παπαδόπουλος",
+    "email": "giorgos.papadopoulos@email.com",
+    "phone": "+30 210 123 4567",
+    "address": "Atina, Yunanistan",
+    "registrationDate": "2024-05-10"
+  },
+  {
+    "id": 24,
+    "name": "Μαρία Οικονόμου",
+    "email": "maria.oikonomou@email.com",
+    "phone": "+30 231 234 5678",
+    "address": "Selanik, Yunanistan",
+    "registrationDate": "2024-05-18"
+  },
+  {
+    "id": 25,
+    "name": "Νίκος Παπαγεωργίου",
+    "email": "nikos.papageorgiou@email.com",
+    "phone": "+30 261 345 6789",
+    "address": "Patras, Yunanistan",
+    "registrationDate": "2024-06-02"
+  },
+  {
+    "id": 26,
+    "name": "Ελένη Κωνσταντίνου",
+    "email": "eleni.konstantinou@email.com",
+    "phone": "+30 281 456 7890",
+    "address": "İrakleion, Yunanistan",
+    "registrationDate": "2024-06-15"
+  },
+  {
+    "id": 27,
+    "name": "Δημήτρης Αθανασίου",
+    "email": "dimitris.athanasiou@email.com",
+    "phone": "+30 241 567 8901",
+    "address": "Larissa, Yunanistan",
+    "registrationDate": "2024-07-01"
+  },
+  {
+    "id": 28,
+    "name": "Κατερίνα Βασιλείου",
+    "email": "katerina.vasiliou@email.com",
+    "phone": "+30 242 678 9012",
+    "address": "Volos, Yunanistan",
+    "registrationDate": "2024-07-12"
+  },
+  {
+    "id": 29,
+    "name": "Αλέξανδρος Νικολάου",
+    "email": "alexandros.nikolaou@email.com",
+    "phone": "+30 224 789 0123",
+    "address": "Rodos, Yunanistan",
+    "registrationDate": "2024-08-05"
+  },
+  {
+    "id": 30,
+    "name": "Σοφία Παναγιώτου",
+    "email": "sofia.panagiotu@email.com",
+    "phone": "+30 265 890 1234",
+    "address": "İoannina, Yunanistan",
+    "registrationDate": "2024-08-20"
   }
 ]
