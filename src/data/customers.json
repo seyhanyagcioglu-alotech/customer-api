@@ -94,5 +94,29 @@
     "phone": "+34 623 456 789",
     "address": "Barcelona, İspanya",
     "registrationDate": "2023-11-12"
+  },
+  {
+    "id": 13,
+    "name": "Екатерина Иванова",
+    "email": "ekaterina.ivanova@email.com",
+    "phone": "+7 495 123 45 67",
+    "address": "Moskova, Rusya",
+    "registrationDate": "2023-11-20"
+  },
+  {
+    "id": 14,
+    "name": "Анастасия Петрова",
+    "email": "anastasia.petrova@email.com",
+    "phone": "+7 812 234 56 78",
+    "address": "St. Petersburg, Rusya",
+    "registrationDate": "2023-12-01"
+  },
+  {
+    "id": 15,
+    "name": "Ольга Соколова",
+    "email": "olga.sokolova@email.com",
+    "phone": "+7 383 345 67 89",
+    "address": "Novosibirsk, Rusya",
+    "registrationDate": "2023-12-10"
   }
 ]
