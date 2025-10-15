@@ -318,5 +318,29 @@
     "phone": "+90 546 789 01 23",
     "address": "Mersin, Türkiye",
     "registrationDate": "2024-10-17"
+  },
+  {
+    "id": 41,
+    "name": "Sophie Dubois",
+    "email": "sophie.dubois@email.com",
+    "phone": "+33 1 42 12 34 56",
+    "address": "Paris, Fransa",
+    "registrationDate": "2024-10-18"
+  },
+  {
+    "id": 42,
+    "name": "Camille Martin",
+    "email": "camille.martin@email.com",
+    "phone": "+33 4 72 23 45 67",
+    "address": "Lyon, Fransa",
+    "registrationDate": "2024-10-19"
+  },
+  {
+    "id": 43,
+    "name": "Amélie Bernard",
+    "email": "amelie.bernard@email.com",
+    "phone": "+33 4 91 34 56 78",
+    "address": "Marseille, Fransa",
+    "registrationDate": "2024-10-20"
   }
 ]
