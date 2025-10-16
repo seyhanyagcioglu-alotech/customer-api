@@ -342,5 +342,29 @@
     "phone": "+33 4 91 34 56 78",
     "address": "Marseille, Fransa",
     "registrationDate": "2024-10-20"
+  },
+  {
+    "id": 44,
+    "name": "Chiara Ferrari",
+    "email": "chiara.ferrari@email.com",
+    "phone": "+39 041 5678 9012",
+    "address": "Venezia, İtalya",
+    "registrationDate": "2024-10-21"
+  },
+  {
+    "id": 45,
+    "name": "Elena Ricci",
+    "email": "elena.ricci@email.com",
+    "phone": "+39 011 6789 0123",
+    "address": "Torino, İtalya",
+    "registrationDate": "2024-10-22"
+  },
+  {
+    "id": 46,
+    "name": "Isabella Marino",
+    "email": "isabella.marino@email.com",
+    "phone": "+39 051 7890 1234",
+    "address": "Bologna, İtalya",
+    "registrationDate": "2024-10-23"
   }
 ]
